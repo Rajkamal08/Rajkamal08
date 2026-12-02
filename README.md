@@ -45,9 +45,6 @@ I love turning ideas into real products — whether that's a mobile app, a web p
 **Backend & Databases**
 <p> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/> </p>
 
-**AI & Machine Learning**
-<p> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/XGBoost-EB5E28?style=for-the-badge&logo=xgboost&logoColor=white"/> <img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge"/> <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge"/> <img src="https://img.shields.io/badge/LLMs_(Llama--3.3)-8A2BE2?style=for-the-badge&logo=meta&logoColor=white"/> </p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:00c9a7&height=3" width="100%"/>
 
 ## 💼 Featured Projects
